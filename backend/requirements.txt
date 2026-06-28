@@ -1,0 +1,7 @@
+fastapi
+httpx
+pydantic-settings
+pymysql
+pytest
+sqlalchemy
+uvicorn

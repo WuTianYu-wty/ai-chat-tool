@@ -1,0 +1,50 @@
+:root {
+  --ink: #171b16;
+  --muted: #697168;
+  --paper: #fbfcf8;
+  --surface: #eef3ed;
+  --panel: #f6f8f3;
+  --line: #d7ded2;
+  --line-strong: #b7c2b0;
+  --hover: #e9efe5;
+  --accent: #1b7f5a;
+  --accent-soft: #deefe6;
+  --danger: #c4492d;
+  --danger-soft: #f7dfd8;
+  --focus: #d8a029;
+  --assistant-message: #fbfcf8;
+  --user-message: #fff6df;
+  --sans: "Microsoft YaHei UI", "Noto Sans SC", "PingFang SC", sans-serif;
+  --heading: Georgia, "Microsoft YaHei UI", serif;
+  --mono: Consolas, "Cascadia Mono", monospace;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--surface);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+input,
+button,
+textarea,
+select {
+  letter-spacing: 0;
+}
